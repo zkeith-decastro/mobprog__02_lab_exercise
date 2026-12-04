@@ -1,0 +1,68 @@
+import '../models/product.dart';
+
+const List<Product> sampleProducts = [
+  Product(
+    id: 'p1',
+    name: 'Wireless Headphones',
+    price: 3833.18,
+    category: 'Audio',
+    imagePath: 'assets/images/headphones.jpg',
+    description: 'Comfortable over-ear headphones with clear sound for daily study and music.',
+  ),
+  Product(
+    id: 'p2',
+    name: 'Mechanical Keyboard',
+    price: 4760.33,
+    category: 'Accessories',
+    imagePath: 'assets/images/keyboard.png',
+    description: 'Compact tactile keyboard built for smooth typing and coding sessions.',
+  ),
+  Product(
+    id: 'p3',
+    name: 'Smart Desk Lamp',
+    price: 1853.01,
+    category: 'Workspace',
+    imagePath: 'assets/images/lamp.webp',
+    description: 'Adjustable desk light with warm and cool brightness levels.',
+  ),
+  Product(
+    id: 'p4',
+    name: 'Insulated Tumbler',
+    price: 1198.07,
+    category: 'Lifestyle',
+    imagePath: 'assets/images/tumbler.webp',
+    description: 'Keeps drinks cold or hot while you are on the go.',
+  ),
+  Product(
+    id: 'p5',
+    name: 'Canvas Backpack',
+    price: 2811.47,
+    category: 'Bags',
+    imagePath: 'assets/images/backpack.webp',
+    description: 'Everyday bag with padded compartments for a laptop and notebooks.',
+  ),
+  Product(
+    id: 'p6',
+    name: 'Portable Monitor',
+    price: 8242.71,
+    category: 'Displays',
+    imagePath: 'assets/images/monitor.webp',
+    description: 'Slim second screen that connects easily for extra workspace.',
+  ),
+  Product(
+    id: 'p7',
+    name: 'Ergonomic Mouse',
+    price: 1596.79,
+    category: 'Accessories',
+    imagePath: 'assets/images/mouse.webp',
+    description: 'Lightweight wireless mouse designed for comfortable all-day use.',
+  ),
+  Product(
+    id: 'p8',
+    name: 'Notebook Set',
+    price: 806.50,
+    category: 'Stationery',
+    imagePath: 'assets/images/notebook.jpg',
+    description: 'Set of ruled notebooks for lecture notes, sketches, and checklists.',
+  ),
+];
